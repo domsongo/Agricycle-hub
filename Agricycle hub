@@ -1,0 +1,34 @@
+agricycle_hub/
+│
+├── lib/
+│   ├── main.dart
+│   ├── app.dart
+│   ├── config/
+│   ├── models/
+│   ├── services/
+│   │    ├── auth_service.dart
+│   │    ├── firestore_service.dart
+│   │    ├── flutterwave_service.dart
+│   │    ├── notification_service.dart
+│   │    └── location_service.dart
+│   ├── screens/
+│   │    ├── splash/
+│   │    ├── login/
+│   │    ├── register/
+│   │    ├── dashboard/
+│   │    ├── marketplace/
+│   │    ├── cart/
+│   │    ├── payment/
+│   │    ├── orders/
+│   │    ├── recycling/
+│   │    ├── profile/
+│   │    └── settings/
+│   ├── widgets/
+│   └── utils/
+│
+├── assets/
+│    ├── images/
+│    ├── icons/
+│    └── logo/
+│
+└── pubspec.yaml
